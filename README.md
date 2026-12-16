@@ -57,93 +57,93 @@ The global **Enterprise Data Archival & Information Lifecycle Management (ILM)**
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Rclone](https://github.com/rclone/rclone)** <a href="https://github.com/rclone/rclone/stargazers"><img src="https://img.shields.io/github/stars/rclone/rclone?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Rclone](https://github.com/rclone/rclone)** <a href="https://github.com/rclone/rclone/stargazers"><img src="https://img.shields.io/github/stars/rclone/rclone?style=social&color=white" alt="GitHub_Stars"/></a>  
   Command-line cloud storage Swiss army knife used to automate scheduled cold-tier archival syncs, client-side encryption, and age-based file purging across 70+ cloud providers.
 
-- **[MinIO](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub stars"/></a>  
+- **[MinIO](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance, Kubernetes-native S3-compatible object store featuring full S3 Object Lifecycle Management (ILM) tiering, expiration rules, and SEC 17a-4(f) compliant Object Lock (WORM).
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="GitHub_Stars"/></a>  
   Ultra-fast columnar OLAP database with declarative SQL `TTL` expressions that automatically downsample, recompress, move rows to cold S3 disks, or delete expired data.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub_Stars"/></a>  
   Self-hosted OCR document archival platform converting physical and digital records into standardized, long-term PDF/A archives with retention tags and full-text search.
 
-- **[Apache Airflow](https://github.com/apache/airflow)** <a href="https://github.com/apache/airflow/stargazers"><img src="https://img.shields.io/github/stars/apache/airflow?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Airflow](https://github.com/apache/airflow)** <a href="https://github.com/apache/airflow/stargazers"><img src="https://img.shields.io/github/stars/apache/airflow?style=social&color=white" alt="GitHub_Stars"/></a>  
   Industry-standard workflow orchestrator for scheduling cold-tier Parquet archival jobs, partition-drop DAGs, and automated GDPR Right-to-Erasure purges.
 
-- **[Restic](https://github.com/restic/restic)** <a href="https://github.com/restic/restic/stargazers"><img src="https://img.shields.io/github/stars/restic/restic?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Restic](https://github.com/restic/restic)** <a href="https://github.com/restic/restic/stargazers"><img src="https://img.shields.io/github/stars/restic/restic?style=social&color=white" alt="GitHub_Stars"/></a>  
   Fast, encrypted, deduplicated open-source backup and archival engine supporting incremental snapshots, automated retention policies (`keep-daily/weekly/yearly`), and S3/cloud backends.
 
-- **[SeaweedFS](https://github.com/seaweedfs/seaweedfs)** <a href="https://github.com/seaweedfs/seaweedfs/stargazers"><img src="https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SeaweedFS](https://github.com/seaweedfs/seaweedfs)** <a href="https://github.com/seaweedfs/seaweedfs/stargazers"><img src="https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=social&color=white" alt="GitHub_Stars"/></a>  
   Distributed object and blob storage system supporting automatic TTL expiration at the volume/object level and transparent warm-to-cold cloud tiering.
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** <a href="https://github.com/timescale/timescaledb/stargazers"><img src="https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** <a href="https://github.com/timescale/timescaledb/stargazers"><img src="https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source PostgreSQL time-series engine featuring automated chunk partitioning, native columnar compression policies (90%+ reduction), and scheduled data retention drops.
 
-- **[Ceph](https://github.com/ceph/ceph)** <a href="https://github.com/ceph/ceph/stargazers"><img src="https://img.shields.io/github/stars/ceph/ceph?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ceph](https://github.com/ceph/ceph)** <a href="https://github.com/ceph/ceph/stargazers"><img src="https://img.shields.io/github/stars/ceph/ceph?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise unified distributed storage platform offering S3 RGW bucket lifecycle policies, multi-site archival replication, and immutable object locking.
 
-- **[Dagster](https://github.com/dagster-io/dagster)** <a href="https://github.com/dagster-io/dagster/stargazers"><img src="https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Dagster](https://github.com/dagster-io/dagster)** <a href="https://github.com/dagster-io/dagster/stargazers"><img src="https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white" alt="GitHub_Stars"/></a>  
   Asset-oriented data orchestrator ideal for managing data retention pipelines, freshness policies, and scheduled cold-storage compaction.
 
-- **[Duplicati](https://github.com/duplicati/duplicati)** <a href="https://github.com/duplicati/duplicati/stargazers"><img src="https://img.shields.io/github/stars/duplicati/duplicati?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Duplicati](https://github.com/duplicati/duplicati)** <a href="https://github.com/duplicati/duplicati/stargazers"><img src="https://img.shields.io/github/stars/duplicati/duplicati?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source encrypted backup client with block-level deduplication, automated retention rules, and native support for S3, Azure Blob, GCS, and B2 cold storage.
 
-- **[Kopia](https://github.com/kopia/kopia)** <a href="https://github.com/kopia/kopia/stargazers"><img src="https://img.shields.io/github/stars/kopia/kopia?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kopia](https://github.com/kopia/kopia)** <a href="https://github.com/kopia/kopia/stargazers"><img src="https://img.shields.io/github/stars/kopia/kopia?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cross-platform, encrypted, deduplicated backup and archival tool with granular snapshot retention policies, compression, and S3/GCS/Azure/WebDAV backends.
 
-- **[BorgBackup](https://github.com/borgbackup/borg)** <a href="https://github.com/borgbackup/borg/stargazers"><img src="https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white" alt="GitHub stars"/></a>  
+- **[BorgBackup](https://github.com/borgbackup/borg)** <a href="https://github.com/borgbackup/borg/stargazers"><img src="https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white" alt="GitHub_Stars"/></a>  
   Deduplicating, authenticated, and encrypted archiver widely trusted for space-efficient long-term Linux/database snapshots with granular pruning schedules.
 
-- **[Velero](https://github.com/vmware-tanzu/velero)** <a href="https://github.com/vmware-tanzu/velero/stargazers"><img src="https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Velero](https://github.com/vmware-tanzu/velero)** <a href="https://github.com/vmware-tanzu/velero/stargazers"><img src="https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white" alt="GitHub_Stars"/></a>  
   Kubernetes-native backup, scheduled retention, and disaster recovery tool for cluster resources and persistent volume snapshots.
 
-- **[Apache Iceberg](https://github.com/apache/iceberg)** <a href="https://github.com/apache/iceberg/stargazers"><img src="https://img.shields.io/github/stars/apache/iceberg?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Iceberg](https://github.com/apache/iceberg)** <a href="https://github.com/apache/iceberg/stargazers"><img src="https://img.shields.io/github/stars/apache/iceberg?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source high-performance table format featuring native snapshot expiration, time-travel queries, hidden partitioning, and orphan-file cleanup across petabyte-scale data lakes.
 
-- **[Delta Lake](https://github.com/delta-io/delta)** <a href="https://github.com/delta-io/delta/stargazers"><img src="https://img.shields.io/github/stars/delta-io/delta?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Delta Lake](https://github.com/delta-io/delta)** <a href="https://github.com/delta-io/delta/stargazers"><img src="https://img.shields.io/github/stars/delta-io/delta?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source ACID storage layer bringing time travel, versioned transaction logs, automated `VACUUM` retention policies, and Z-Order/Liquid Clustering compaction to data lakes.
 
-- **[Longhorn](https://github.com/longhorn/longhorn)** <a href="https://github.com/longhorn/longhorn/stargazers"><img src="https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Longhorn](https://github.com/longhorn/longhorn)** <a href="https://github.com/longhorn/longhorn/stargazers"><img src="https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cloud-native distributed block storage for Kubernetes with recurring snapshot/backup schedules, retention policies, and S3/NFS archival targets.
 
-- **[Apache Hudi](https://github.com/apache/hudi)** <a href="https://github.com/apache/hudi/stargazers"><img src="https://img.shields.io/github/stars/apache/hudi?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Hudi](https://github.com/apache/hudi)** <a href="https://github.com/apache/hudi/stargazers"><img src="https://img.shields.io/github/stars/apache/hudi?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source transactional data lake platform supporting incremental archival compaction, timeline time-travel, record-level TTL deletion, and automated cleaner services.
 
-- **[LakeFS](https://github.com/treeverse/lakeFS)** <a href="https://github.com/treeverse/lakeFS/stargazers"><img src="https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white" alt="GitHub stars"/></a>  
+- **[LakeFS](https://github.com/treeverse/lakeFS)** <a href="https://github.com/treeverse/lakeFS/stargazers"><img src="https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source data version control platform providing Git-like branching, zero-copy cloning, garbage collection, and retention lifecycle policies atop S3, GCS, and Azure Blob.
 
-- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** <a href="https://github.com/pgbackrest/pgbackrest/stargazers"><img src="https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white" alt="GitHub stars"/></a>  
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** <a href="https://github.com/pgbackrest/pgbackrest/stargazers"><img src="https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-grade PostgreSQL backup and Point-in-Time Recovery (PITR) manager enforcing WAL archival, retention windows, and S3/GCS/Azure immutable archive storage.
 
-- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** <a href="https://github.com/unitycatalog/unitycatalog/stargazers"><img src="https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** <a href="https://github.com/unitycatalog/unitycatalog/stargazers"><img src="https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source, multimodal catalog for centralized governance, access control, and lifecycle metadata across open data lakehouse tables.
 
-- **[Barman](https://github.com/EnterpriseDB/barman)** <a href="https://github.com/EnterpriseDB/barman/stargazers"><img src="https://img.shields.io/github/stars/EnterpriseDB/barman?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Barman](https://github.com/EnterpriseDB/barman)** <a href="https://github.com/EnterpriseDB/barman/stargazers"><img src="https://img.shields.io/github/stars/EnterpriseDB/barman?style=social&color=white" alt="GitHub_Stars"/></a>  
   Backup and Recovery Manager for PostgreSQL supporting automated WAL archiving, retention policies, and remote cloud object storage integration.
 
-- **[pg_partman (PostgreSQL Partition Manager)](https://github.com/pgpartman/pg_partman)** <a href="https://github.com/pgpartman/pg_partman/stargazers"><img src="https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white" alt="GitHub stars"/></a>  
+- **[pg_partman (PostgreSQL Partition Manager)](https://github.com/pgpartman/pg_partman)** <a href="https://github.com/pgpartman/pg_partman/stargazers"><img src="https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white" alt="GitHub_Stars"/></a>  
   Essential PostgreSQL extension automating time-based and serial table partition creation, cold-storage detachment, and automated old-partition TTL retention/dropping.
 
-- **[Apache Polaris](https://github.com/apache/polaris)** <a href="https://github.com/apache/polaris/stargazers"><img src="https://img.shields.io/github/stars/apache/polaris?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Polaris](https://github.com/apache/polaris)** <a href="https://github.com/apache/polaris/stargazers"><img src="https://img.shields.io/github/stars/apache/polaris?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source, vendor-neutral catalog for Apache Iceberg providing cross-engine governance, credential vending, and table lifecycle management.
 
-- **[pt-archiver (Percona Toolkit)](https://github.com/percona/percona-toolkit)** <a href="https://github.com/percona/percona-toolkit/stargazers"><img src="https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white" alt="GitHub stars"/></a>  
+- **[pt-archiver (Percona Toolkit)](https://github.com/percona/percona-toolkit)** <a href="https://github.com/percona/percona-toolkit/stargazers"><img src="https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white" alt="GitHub_Stars"/></a>  
   Battle-tested open-source utility for safely archiving and purging millions of historical MySQL/InnoDB rows to archive tables or files without production lock contention.
 
-- **[Project Nessie](https://github.com/projectnessie/nessie)** <a href="https://github.com/projectnessie/nessie/stargazers"><img src="https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Project Nessie](https://github.com/projectnessie/nessie)** <a href="https://github.com/projectnessie/nessie/stargazers"><img src="https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white" alt="GitHub_Stars"/></a>  
   Git-like transactional catalog for Apache Iceberg enabling multi-table snapshot retention, branch expiration policies, and reproducible point-in-time historical audits.
 
-- **[Apache Ozone](https://github.com/apache/ozone)** <a href="https://github.com/apache/ozone/stargazers"><img src="https://img.shields.io/github/stars/apache/ozone?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Ozone](https://github.com/apache/ozone)** <a href="https://github.com/apache/ozone/stargazers"><img src="https://img.shields.io/github/stars/apache/ozone?style=social&color=white" alt="GitHub_Stars"/></a>  
   Scalable, redundant, distributed object store for big data workloads with S3 compatibility, bucket/key lifecycle management, and snapshot support.
 
-- **[Ghostferry (Shopify)](https://github.com/Shopify/ghostferry)** <a href="https://github.com/Shopify/ghostferry/stargazers"><img src="https://img.shields.io/github/stars/Shopify/ghostferry?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ghostferry (Shopify)](https://github.com/Shopify/ghostferry)** <a href="https://github.com/Shopify/ghostferry/stargazers"><img src="https://img.shields.io/github/stars/Shopify/ghostferry?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Go library for live-migrating and archiving large MySQL datasets between instances with minimal downtime.
 
-- **[Piler (Open Source Email Archiver)](https://github.com/jsuto/piler)** <a href="https://github.com/jsuto/piler/stargazers"><img src="https://img.shields.io/github/stars/jsuto/piler?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Piler (Open Source Email Archiver)](https://github.com/jsuto/piler)** <a href="https://github.com/jsuto/piler/stargazers"><img src="https://img.shields.io/github/stars/jsuto/piler?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source enterprise email archiving solution providing deduplicated storage, legal-hold retention rules, and e-discovery search for compliance audits.
 
 ---
@@ -177,4 +177,4 @@ You can also support ongoing maintenance and curation:
 
 ## ⚖️ Disclaimer
 
-Pricing, free-tier limits, company revenue/valuations, and GitHub star counts are accurate as of December 2026 and are subject to change. Always verify current terms on the respective vendor's official website.
+Pricing, free-tier limits, company revenue/valuations, and GitHub Stars_Counts are accurate as of December 2026 and are subject to change. Always verify current terms on the respective vendor's official website.
